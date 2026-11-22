@@ -50,6 +50,7 @@ hands-on networking skills.
 | 04 | VLAN Configuration Lab | Planned |
 | 05 | Static Routing Lab | Planned |
 | 06 | ARP Analysis Lab | Planned |
+| 07 | spanning-tree-etherchannel | In Progress |
 
 ## Learning Progress
 
@@ -59,6 +60,7 @@ practical exercises, and hands-on labs.
 
 ## Author
 
+##Deen Md. Salauddin Kaif
 Networking and Cybersecurity Learner
 
 ---
