@@ -1,0 +1,32 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Credentials and keys
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Logs and captures
+*.log
+*.pcap
+*.pcapng
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Operating system
+Thumbs.db
+.DS_Store
