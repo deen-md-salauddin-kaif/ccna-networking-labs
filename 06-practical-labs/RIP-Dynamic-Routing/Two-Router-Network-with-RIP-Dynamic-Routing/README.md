@@ -14,7 +14,7 @@ The network consists of:
 - 3 IP Networks
 - RIP Dynamic Routing
 
-![Network Topology](Screenshots/Network Topology.png)
+![Network Topology](Screenshots/Network-Topology.png)
 
 ## IP Addressing
 
