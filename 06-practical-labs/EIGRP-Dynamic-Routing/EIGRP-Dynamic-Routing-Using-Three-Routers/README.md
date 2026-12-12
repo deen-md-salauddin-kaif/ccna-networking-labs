@@ -124,6 +124,6 @@ These commands help verify EIGRP neighbor relationships, dynamically learned rou
 
 This lab provided practical experience with EIGRP dynamic routing using three Cisco routers. I also learned how to troubleshoot connectivity issues by checking individual router interfaces and identifying duplicate IP addresses. Overall, this exercise improved my understanding of dynamic routing and network troubleshooting.
 
-##Author 
+## Author 
 
 Deen Md. Salauddin Kaif
