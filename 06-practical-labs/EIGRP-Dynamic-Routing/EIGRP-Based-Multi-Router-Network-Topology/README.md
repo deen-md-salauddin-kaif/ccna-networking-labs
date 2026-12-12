@@ -22,7 +22,7 @@ Finally, I tested the network connectivity using the ping command to verify whet
 
 ###  Topology 
 
-![Multi Router Network Topology](Screenshots/EIGRP-Network-Topology)
+![Multi Router Network Topology](Screenshots/EIGRP-Network-Topology.png)
 
 ###  Problems Faced and Troubleshooting
 
@@ -47,7 +47,7 @@ After correcting the missing IP configuration, I tested the connection again fro
 ###  Testing and Verification
 After completing all the configurations, I performed ping tests between different PCs to verify network connectivity. The successful ping response confirmed that the routers were properly configured and communication between the networks was established.
 
-### 6. Conclusion
+###  Conclusion
 In conclusion, I successfully designed and configured a multi-router network using the EIGRP dynamic routing protocol in Cisco Packet Tracer. During this lab, I learned how to configure router interfaces, assign IP addresses to PCs, implement dynamic routing, and troubleshoot network connectivity problems. I also gained practical experience in identifying configuration errors and resolving them. Finally, successful ping tests confirmed that the network was functioning properly.
 
 ##  Author 
