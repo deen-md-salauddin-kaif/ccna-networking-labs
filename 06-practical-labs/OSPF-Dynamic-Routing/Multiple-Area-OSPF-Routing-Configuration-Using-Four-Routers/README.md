@@ -18,7 +18,7 @@ The topology includes:
 - WAN links connecting routers.
 - OSPF dynamic routing for exchanging network information.
 
-[Network Topology](Scrrenshots/Network-Topology.png)
+![Network Topology](Scrrenshots/Network-Topology.png)
 
 ## IP Addressing
 
