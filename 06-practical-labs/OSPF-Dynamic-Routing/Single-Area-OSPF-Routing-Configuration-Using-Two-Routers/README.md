@@ -11,7 +11,7 @@ The network consists of two routers, four switches, eight PCs, and two laptops. 
 - 8 PCs
 - 2 Laptops
 
-![Network Topology](Screenshots/Network-Topology)
+![Network Topology](Screenshots/Network-Topology.png)
 
 ## Technologies Used
 - Cisco Packet Tracer
