@@ -34,7 +34,7 @@ I created the network topology using Cisco Packet Tracer.
 
 The network includes:
 
-- 5 Routers
+- 4 Routers
 - Multiple Switches
 - Finance Department PCs
 - Guest Department PCs
